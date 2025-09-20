@@ -1,0 +1,243 @@
+/* Sticky layout to keep footer at bottom */
+html,
+body {
+    height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+footer {
+    margin-top: auto;
+}
+
+:root {
+    --soft-bg: #f6f7fb;
+    --soft-card: #ffffff;
+    --soft-text: #2d3748;
+    --soft-muted: #6b7280;
+    --soft-accent: #64748b;
+    --soft-accent-strong: #4f6d9a;
+    --soft-accent-hover: #465f86;
+    --soft-outline-hover: #eef2f7;
+}
+
+body {
+    background: var(--soft-bg) !important;
+    color: var(--soft-text);
+}
+
+.navbar.bg-primary {
+    background: #4f6d9a !important;
+}
+
+.btn-primary {
+    background: var(--soft-accent-strong);
+    border-color: var(--soft-accent-strong);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background: var(--soft-accent-hover);
+    border-color: var(--soft-accent-hover);
+}
+
+.btn-outline-primary {
+    color: var(--soft-accent-strong);
+    border-color: var(--soft-accent-strong);
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+    background: var(--soft-accent-strong);
+    color: #fff;
+    border-color: var(--soft-accent-strong);
+}
+
+.btn-outline-secondary:hover,
+.btn-outline-secondary:focus {
+    background: var(--soft-outline-hover);
+    color: var(--soft-text);
+}
+
+.card {
+    border-radius: 14px;
+    border: 0;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, .06);
+    background: var(--soft-card);
+}
+
+.table thead {
+    background: #eef2f7;
+}
+
+.badge.bg-primary {
+    background: var(--soft-accent-strong) !important;
+}
+
+footer.bg-primary {
+    background: #4f6d9a !important;
+}
+
+.page-wrap {
+    max-width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: clamp(16px, 4vw, 40px);
+    padding-right: clamp(16px, 4vw, 40px);
+}
+
+/* Dashboard stat cards */
+.stat-card {
+    background: #ffffff;
+    border-radius: 14px;
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.stat-icon {
+    background: linear-gradient(135deg, #f4f6fb 0%, #eef2f7 100%);
+    color: #5b6b86;
+}
+
+.stat-value {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #2d3748;
+}
+
+.stat-label {
+    font-size: .925rem;
+    color: #6b7280;
+}
+
+@media (max-width: 575.98px) {
+    .stat-value {
+        font-size: 1.5rem;
+    }
+}
+
+/* Patient detail */
+.patient-header {
+    background: linear-gradient(180deg, #f7f9fc 0%, #ffffff 100%);
+    border-radius: 14px;
+    padding: 16px 20px;
+}
+
+.info-item strong {
+    color: #2d3748;
+}
+
+.card-header {
+    border-bottom: 1px solid #edf2f7;
+}
+
+/* Status dot */
+.status-dot {
+    width: 10px;
+    height: 10px;
+}
+
+.status-dot-online {
+    background-color: #4caf50;
+}
+
+.status-dot-offline {
+    background-color: #dc3545;
+}
+
+/* Navbar modern styling */
+.navbar-modern {
+    background: linear-gradient(180deg, #576f98 0%, #4f6d9a 100%) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, .08);
+}
+
+.navbar-modern .navbar-brand {
+    font-weight: 700;
+    letter-spacing: .2px;
+}
+
+.navbar-modern .nav-link {
+    position: relative;
+    color: #e9eef7 !important;
+    opacity: .9;
+    padding-left: .75rem;
+    padding-right: .75rem;
+}
+
+/* Keep avatar spacing stable on hover */
+.navbar-modern .nav-link.dropdown-toggle img {
+    margin-right: .5rem;
+}
+
+.navbar-modern .nav-link.dropdown-toggle:hover img {
+    margin-right: .5rem;
+}
+
+.navbar-modern .nav-link:hover {
+    opacity: 1;
+}
+
+.navbar-modern .nav-link.active {
+    color: #ffffff !important;
+}
+
+/* Removed underline effect on nav links */
+
+.navbar-modern .dropdown-menu {
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 0, .06);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, .08);
+    padding: .5rem;
+}
+
+/* Enforce consistent spacing in dropdown items */
+.navbar-modern .dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    border-radius: 8px;
+    padding: .5rem .75rem;
+}
+
+.navbar-modern .dropdown-item i {
+    flex: 0 0 1.1rem;
+    text-align: center;
+}
+
+.navbar-modern .dropdown-item:hover,
+.navbar-modern .dropdown-item:focus {
+    background: rgba(79, 109, 154, .08);
+    color: var(--soft-text);
+}
+
+.navbar-modern .dropdown-item.active,
+.navbar-modern .dropdown-item:active {
+    background: var(--soft-accent-strong);
+    color: #fff;
+}
+
+.navbar-modern .dropdown-item.text-danger:hover {
+    background: rgba(220, 53, 69, .08);
+    color: #dc3545;
+}
+
+.navbar-modern .navbar-toggler {
+    border-color: rgba(255, 255, 255, .35);
+}
+
+.navbar-modern .navbar-toggler:focus {
+    box-shadow: none;
+}
